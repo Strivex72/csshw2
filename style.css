@@ -1,0 +1,89 @@
+#img{
+background-color:#00001a ;
+width: 100%; 
+font-size: medium;
+display: inline-block;
+margin: -8px -8px;
+padding: 8px 8px ;
+text-align: center;
+
+}
+
+
+.photo{
+    width: 180px; 
+    height: auto;
+ margin-left: 0px;
+  margin-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+font-size: medium;
+padding-left: 0px ;
+padding-right: 0px;
+padding-bottom: 0px;
+padding-top: 0px;
+text-align: center;
+display: inline-block;
+}
+
+.column{
+  width: 200px;
+  height: 0px;
+  padding: 15px;
+  margin: 50px auto;
+  text-align:center;
+  display: inline-block;
+  vertical-align: middle;
+  align-items: center;
+  
+}
+
+.color{
+    color: orangered;
+    font-size: 18px;
+}
+
+.color1{
+    color: black;
+    font-size: 12px;
+}
+
+.my-button{
+    color:  #6666ff;
+    width: 450px;
+    height: 30px;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    background-color: #ececf9;
+}
+
+.my-button:active {
+  background-color:  #4d4dff;
+  color: white;
+  font-weight: bold;
+}
+
+.main{
+  border-radius: 8px; 
+  background-color: white;
+
+}
+
+body {
+  background-color: #f2f4f8; 
+}
+
+.main2{
+font-size: small;
+
+
+}
+
+@media screen and (max-width: 768px) {
+        .container {
+            width: 100%;
+            padding: 0 15px;
+        }
+    }
